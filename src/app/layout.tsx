@@ -14,8 +14,15 @@ export default function RootLayout({
     <html lang="es">
       <body>
         <Provider store={store}>
-          <Navbar />
-          {children}
+          <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
+            <Navbar />
+            <main style={{ flex: 1 }}>
+              {children}
+            </main>
+            <footer style={{ textAlign: 'center', padding: '20px', backgroundColor: '#1e293b', color: 'white', marginTop: 'auto' }}>
+              Hecho por: Javier Mejía - MF232724
+            </footer>
+          </div>
         </Provider>
       </body>
     </html>

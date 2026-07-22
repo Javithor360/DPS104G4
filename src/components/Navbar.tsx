@@ -26,7 +26,8 @@ export default function Navbar() {
         <Link href="/dashboard">Dashboard</Link>
       </div>
 
-      <div className="cart-container">
+      <div className="cart-container" style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
+        <span style={{ color: 'white', fontWeight: 'bold' }}>MF232724</span>
         <button className="cart-button" onClick={() => setShowCart(!showCart)}>
           🛒 Carrito ({totalItems})
         </button>
