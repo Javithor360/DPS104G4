@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 
-import { clearCart } from "../redux/cartSlice";
+import { clearCart, removeFromCart } from "../redux/cartSlice";
 import { useAppDispatch, useAppSelector } from "../redux/hooks";
 
 import "../styles/navbar.css";
@@ -52,6 +52,14 @@ export default function Navbar() {
 
                       <strong>${item.price * item.quantity}</strong>
                     </div>
+
+                    <button 
+                      onClick={() => dispatch(removeFromCart(item.id))}
+                      style={{ background: 'none', border: 'none', cursor: 'pointer', fontSize: '1.2rem' }}
+                      title="Eliminar"
+                    >
+                      🗑️
+                    </button>
                   </div>
                 ))}
 
